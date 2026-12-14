@@ -1,0 +1,2 @@
+# orzuga-qadam
+intizomni shakllantirish
